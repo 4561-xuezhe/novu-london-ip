@@ -3,3 +3,6 @@
 
 /novu-london-ip-assets/*
   Cache-Control: public, max-age=86400
+
+/media/*
+  Cache-Control: public, max-age=86400
