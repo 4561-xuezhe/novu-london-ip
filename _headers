@@ -1,0 +1,5 @@
+/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/novu-london-ip-assets/*
+  Cache-Control: public, max-age=86400
